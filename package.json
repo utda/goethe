@@ -23,11 +23,18 @@
     "better-sqlite3": "^12.5.0",
     "CETEIcean": "^1.7.3",
     "splitpanes": "^3.1.5",
-    "vue-i18n": "^11.0.0",
+    "vue-i18n": "11.4.25",
     "vue3-smooth-scroll": "^0.8.1",
     "vuetify": "^3.7.6"
   },
   "overrides": {
-    "brace-expansion": ">=5.0.8"
+    "brace-expansion": ">=5.0.8",
+    "@intlify/core": "11.4.25",
+    "@intlify/core-base": "11.4.25",
+    "@intlify/shared": "11.4.25",
+    "@intlify/message-compiler": "11.4.25",
+    "@intlify/vue-i18n-extensions": {
+      "vue-i18n": "11.4.25"
+    }
   }
 }
